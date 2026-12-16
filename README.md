@@ -1,0 +1,23 @@
+# go-cloudnative
+
+从零学习 Go 与云原生的公开记录。目标：2027 年夏季进入云原生 / Kubernetes 平台 / AI 平台方向实习。
+
+A public learning log: Go from scratch, on the way to cloud-native and AI platform engineering.
+
+## 路线 Roadmap
+
+- [ ] Go 核心：语法、结构体、接口、并发（2026-12-16 – 12-29）
+- [ ] 后端基础：HTTP、Gin、MySQL、Redis、JWT（12-30 – 2027-01-05）
+- [ ] Linux + Docker（01-06 – 01-12）
+- [ ] Kubernetes：kind、HPA、Prometheus / Grafana（01-13 – 01-26）
+- [ ] 旗舰项目：Agent 会话感知的 LLM 服务调度 Operator（01-27 – 02-09，独立仓库）
+
+## 进度 Progress
+
+- `day01/` — WSL2 + Go 1.27.5 环境搭建，第一个 Go 程序
+- `day02/` — A Tour of Go 基础部分练习：包、函数、变量、类型、常量
+- 每天一个文件夹，当天代码当天提交；算法题在单独的 `leetcode-go` 仓库（12-18 起）
+
+## 环境 Environment
+
+Windows + WSL2 (Ubuntu) · Go 1.27.5 · VS Code (WSL)
