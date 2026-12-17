@@ -16,6 +16,7 @@ A public learning log: Go from scratch, on the way to cloud-native and AI platfo
 
 - `day01/` — WSL2 + Go 1.27.5 环境搭建，第一个 Go 程序
 - `day02/` — A Tour of Go 基础部分练习：包、函数、变量、类型、常量
+- `day03/` — A Tour of Go 流程控制练习 + 猜数字游戏
 - 每天一个文件夹，当天代码当天提交；算法题在单独的 `leetcode-go` 仓库（12-18 起）
 
 ## 环境 Environment
