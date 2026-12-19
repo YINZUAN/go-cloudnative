@@ -1,0 +1,1 @@
+go is fun and go is fast and kubernetes is go
