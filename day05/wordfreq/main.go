@@ -14,14 +14,26 @@ func wordCount(s string) map[string]int {
 	}
 	return m
 }
+func countFile(path string) (map[string]int, error) {
+	data, err := os.ReadFile(path)
+	if err != nil {
+		return nil, err
+	}
+	return wordCount(string(data)), nil
+}
 
 func main() {
-	data, err := os.ReadFile("sample.txt")
+	counts, err := countFile("sample.txt")
 	if err != nil {
 		fmt.Println(err)
-		return
+	} else {
+		fmt.Println(counts)
 	}
-	counts := wordCount(string(data))
-	fmt.Println(counts)
 
+	counts, err = countFile("missing.txt")
+	if err != nil {
+		fmt.Println(err)
+	} else {
+		fmt.Println(counts)
+	}
 }

@@ -19,6 +19,7 @@ A public learning log: Go from scratch, on the way to cloud-native and AI platfo
 - `day03/` — A Tour of Go 流程控制练习 + 猜数字游戏
 - `day04/` — 指针、结构体、数组与 slice，5 组练习
 - `day05/` — map、函数值、闭包，词频统计小项目
+- `day06/` — 方法、接口、错误处理，词频统计加 error 返回
 - 每天一个文件夹，当天代码当天提交；算法题在单独的 `leetcode-go` 仓库（12-18 起）
 
 ## 环境 Environment
