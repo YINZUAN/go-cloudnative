@@ -1,0 +1,5 @@
+- `os.ReadFile` 返回 data + err，先判 err，失败就 return 结束
+- `string(data)` 转字符串，`Split` 按 `\n` 切行
+- 解析失败返回两个 `""` 占位，看 err 判断成败
+- map 计数 + bad，`append` 收集 ERROR 要赋值回去
+- 报告固定顺序打印，不直接打印 map

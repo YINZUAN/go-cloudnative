@@ -1,0 +1,6 @@
+info: server started
+WARN: memory high
+ERROR: disk full: /dev/sda
+info: request ok
+error: timeout
+debug: hello
