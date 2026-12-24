@@ -22,6 +22,7 @@ A public learning log: Go from scratch, on the way to cloud-native and AI platfo
 - `day06/` — 方法、接口、错误处理，词频统计加 error 返回
 - `day07/` — 泛型、strings、strconv，日志行解析 parseLog
 - `day08/` — 周项目：命令行日志分析器 v1，读文件、解析、计数、报告
+- `day09/` — 并发入门：goroutine、channel、缓冲、range+close，三个工人算平方
 - 每天一个文件夹，当天代码当天提交；算法题在单独的 `leetcode-go` 仓库（12-18 起）
 
 ## 环境 Environment
