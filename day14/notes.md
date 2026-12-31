@@ -1,0 +1,8 @@
+- worker pool 三件套：taskCh 发任务、resultCh 收结果、WaitGroup 等工人下班
+- channel 方向：<-chan 只收，chan<- 只发，编译器防写反
+- 两个关门 goroutine：发完任务关 taskCh，工人全下班关 resultCh
+- resultCh 带缓冲 len(tasks)，工人发结果不阻塞
+- 结果乱序是正常的，sort.Slice 按 TaskID 排回来
+- 错误也走 Result.Err，不中断整个池子
+- 计时：1 工人约 900ms，3 工人约 300ms
+- go test -race 验证无数据竞争

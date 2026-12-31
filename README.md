@@ -27,6 +27,7 @@ A public learning log: Go from scratch, on the way to cloud-native and AI platfo
 - `day11/` — sync 包：WaitGroup、Mutex、Once，数据竞态与 race detector
 - `day12/` — context 取消与超时：WithCancel、WithTimeout、广播停工
 - `day13/` — 测试与 benchmark：表驱动、t.Run 子测试、覆盖率、go mod
+- `day14/` — 周项目：并发任务池，worker pool、排序、错误处理、计时对比、race 测试
 - 每天一个文件夹，当天代码当天提交；算法题在单独的 `leetcode-go` 仓库（12-18 起）
 
 ## 环境 Environment
